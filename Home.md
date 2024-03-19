@@ -1,8 +1,12 @@
 # Hinge Data Typescript Wrapper
 
-## Table of contents
+Docs generated through [Typedoc](https://typedoc.org/) and 
+[Typedoc markdown plugin](https://www.npmjs.com/package/typedoc-plugin-markdown).
 
-### Classes
+[HingeData](classes/HingeData.md) is the main class which contains some summary methods
+and all the [Interactions](classes/Interaction.md).
+
+## Classes
 
 - [HingeData](classes/HingeData.md)
 - [Interaction](classes/Interaction.md)
