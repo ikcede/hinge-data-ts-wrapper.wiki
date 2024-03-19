@@ -3,14 +3,13 @@
 Docs generated through [Typedoc](https://typedoc.org/) and 
 [Typedoc markdown plugin](https://www.npmjs.com/package/typedoc-plugin-markdown).
 
-[HingeData](classes/HingeData.md) is the main class which contains some summary methods
-and all the [Interactions](classes/Interaction.md).
+[HingeData](../wiki/HingeData) is the main class which contains some summary methods
+and all the [Interactions](../wiki/Interaction).
 
-## Classes
+### Classes
 
-- [HingeData](classes/HingeData.md)
-- [Interaction](classes/Interaction.md)
-- [Like](classes/Like.md)
-- [Message](classes/Message.md)
-- [WeMet](classes/WeMet.md)
-
+- [HingeData](../wiki/HingeData)
+- [Interaction](../wiki/Interaction)
+- [Like](../wiki/Like)
+- [Message](../wiki/Message)
+- [WeMet](../wiki/WeMet)
